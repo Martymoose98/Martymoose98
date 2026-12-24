@@ -4,12 +4,24 @@
 <text class="title" x="28" y="40">GitHub statistics</text>
 <text class="title" x="404" y="40">Top languages</text>
 <line x1="376" y1="24" x2="376" y2="206" stroke="#b8402f"/>
-<text x="28" y="72">Stars earned</text><text class="number" x="348" y="72" text-anchor="end">...</text>
-<text x="28" y="98">Commits, past year</text><text class="number" x="348" y="98" text-anchor="end">...</text>
-<text x="28" y="124">Pull requests</text><text class="number" x="348" y="124" text-anchor="end">...</text>
-<text x="28" y="150">Issues</text><text class="number" x="348" y="150" text-anchor="end">...</text>
-<text x="28" y="176">Public repos</text><text class="number" x="348" y="176" text-anchor="end">...</text>
-<text x="28" y="202">Followers</text><text class="number" x="348" y="202" text-anchor="end">...</text>
+<text x="28" y="72">Stars earned</text><text class="number" x="348" y="72" text-anchor="end">58</text>
+<text x="28" y="98">Commits, past year</text><text class="number" x="348" y="98" text-anchor="end">682</text>
+<text x="28" y="124">Pull requests</text><text class="number" x="348" y="124" text-anchor="end">19</text>
+<text x="28" y="150">Issues</text><text class="number" x="348" y="150" text-anchor="end">4</text>
+<text x="28" y="176">Public repos</text><text class="number" x="348" y="176" text-anchor="end">25</text>
+<text x="28" y="202">Followers</text><text class="number" x="348" y="202" text-anchor="end">17</text>
 <clipPath id="bar"><rect x="404" y="58" width="328" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect x="404.00" y="58" width="309.39" height="10" fill="#f34b7d"/>
+<rect x="712.89" y="58" width="6.75" height="10" fill="#555555"/>
+<rect x="719.14" y="58" width="6.04" height="10" fill="#b07219"/>
+<rect x="724.69" y="58" width="4.57" height="10" fill="#3572A5"/>
+<rect x="728.76" y="58" width="2.23" height="10" fill="#7355dd"/>
+<rect x="730.49" y="58" width="2.01" height="10" fill="#DA3434"/>
 </g>
+<circle cx="410" cy="97" r="5" fill="#f34b7d"/><text x="424" y="102">C++ 94.2%</text>
+<circle cx="578" cy="97" r="5" fill="#555555"/><text x="592" y="102">C 1.9%</text>
+<circle cx="410" cy="131" r="5" fill="#b07219"/><text x="424" y="136">Java 1.7%</text>
+<circle cx="578" cy="131" r="5" fill="#3572A5"/><text x="592" y="136">Python 1.2%</text>
+<circle cx="410" cy="165" r="5" fill="#7355dd"/><text x="424" y="170">C# 0.5%</text>
+<circle cx="578" cy="165" r="5" fill="#DA3434"/><text x="592" y="170">CMake 0.5%</text>
 </svg>
