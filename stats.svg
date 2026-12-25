@@ -4,7 +4,7 @@
 <text class="title" x="28" y="40">GitHub statistics</text>
 <text class="title" x="404" y="40">Top languages</text>
 <line x1="376" y1="24" x2="376" y2="206" stroke="#b8402f"/>
-<text x="28" y="72">Stars earned</text><text class="number" x="348" y="72" text-anchor="end">58</text>
+<text x="28" y="72">Stars earned</text><text class="number" x="348" y="72" text-anchor="end">59</text>
 <text x="28" y="98">Commits, past year</text><text class="number" x="348" y="98" text-anchor="end">750</text>
 <text x="28" y="124">Pull requests</text><text class="number" x="348" y="124" text-anchor="end">19</text>
 <text x="28" y="150">Issues</text><text class="number" x="348" y="150" text-anchor="end">4</text>
