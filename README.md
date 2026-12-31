@@ -14,7 +14,13 @@ I'm Martin. I take games and binaries apart to see how they work, then build thi
 - **Systems:** Windows internals, hooking, graphics
 - **Languages:** C++, x64 assembly
 
-## Featured project
+## Featured projects
+
+### [CapgrasDelusion](https://github.com/Martymoose98/CapgrasDelusion)
+
+NieR Replicant ver.1.22474487139, rebuilt in C++ from the PC version. The start of the story is playable, and you can play as Kainé. Most of the code is written by Claude under strict rules and checked against the original game. It has no game files, so you need your own copy.
+
+[![Playing as Kainé](https://raw.githubusercontent.com/Martymoose98/CapgrasDelusion/HEAD/docs/journal/2026_12_24_kaine_played.jpg)](https://github.com/Martymoose98/CapgrasDelusion)
 
 ### [2BHook](https://github.com/Martymoose98/2BHook)
 
